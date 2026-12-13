@@ -1,0 +1,139 @@
+:root {
+   --text-color: #100d0d;
+   --background-color: #6b61aa;
+
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+ html{ scroll-behavior: smooth;}
+
+ body {
+     font-family: 'Poppins', sans-serif;
+ }
+
+
+ /* short description */
+ .Short-description{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 50px;
+     margin: 60px 0;
+  
+
+ }
+ 
+  .Short-description .text {
+    flex:6;
+    
+  }
+  .Short-description .text h2{
+    font-size: 30px;
+
+   
+    text-transform: uppercase;
+  }
+
+  .Short-description .image{
+    flex: 10;
+    height: 100px;
+
+  }
+
+  .Short-description  .headshot{
+    flex: 3;
+
+  }
+
+  .Short-description .text p {
+    font-size: 20px;
+
+  }
+
+
+.Projects {
+  display: flex;
+    gap: 30px;
+   padding: 0 55px;
+}
+
+.Projects .text {
+  flex: 5;
+  min-width: 670px;
+}
+
+.Projects .text p {
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.Projects .project-gallery {
+  flex: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.Projects .project-gallery img {
+  width: 260px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+
+/* Software i use */
+.Soft {
+  padding: 0 55px;
+
+  margin-bottom: 100px;
+}
+
+.Soft .text {
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.Soft .text h2 {
+  font-size: 36px;
+}
+
+.Soft .cells {
+  display: flex;
+  justify-content: center;
+   flex-wrap: wrap;
+  gap: 20px;
+}
+
+.Soft .cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  border: 1.5px solid #d3d3d3;
+  border-radius: 5px;
+}
+
+.Soft .cell img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+/* contacts*/
+
+.Hack-Club-Contact {
+  padding: 0 55px;
+  margin-bottom: 100px;
+
+}
+ .Hack-Club-Contact .text{
+  text-align: center;
+  
+ } 
+
+
