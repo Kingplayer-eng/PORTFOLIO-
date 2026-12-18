@@ -1,1 +1,2 @@
 My own PortFolio made for ysws it show how much i worked in hack club and all thing i learned . I used html and css i had to fix some issue for myself and used ai only for debugging in code and nothing else. 
+I wanted a border look for my portfolio and use margin in css . It got a lot confusing in last and frustrating as it was not working properly as html and css is really  picky in names and smt. 
