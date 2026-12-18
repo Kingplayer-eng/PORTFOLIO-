@@ -1,1 +1,1 @@
-My own PortFolio made for ysws it show how much i worked in hack club and all thing i learned . 
+My own PortFolio made for ysws it show how much i worked in hack club and all thing i learned . I used html and css i had to fix some issue for myself and used ai only for debugging in code and nothing else. 
